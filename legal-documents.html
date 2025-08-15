@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Documents - OfferCaptain Extension</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            background-color: #ecf0f1;
+            border-bottom: 1px solid #bdc3c7;
+        }
+        
+        .nav-tab {
+            flex: 1;
+            padding: 15px 20px;
+            text-align: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 500;
+            color: #7f8c8d;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-tab.active {
+            background-color: white;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #d5dbdb;
+            color: #2c3e50;
+        }
+        
+        .content-section {
+            display: none;
+            padding: 40px;
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .section ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+        }
+        
+        .disclaimer {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .disclaimer h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            background-color: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .contact-info h3 {
+            color: #0c5460;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e9ecef;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            font-size: 1.2em;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            display: none;
+        }
+        
+        .back-to-top:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        .back-to-top.visible {
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .content-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>OfferCaptain</h1>
+            <div class="subtitle">Legal Documents</div>
+        </div>
+
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showSection('privacy')">Privacy Policy</button>
+            <button class="nav-tab" onclick="showSection('terms')">Terms of Service</button>
+        </div>
+
+        <!-- Privacy Policy Section -->
+        <div id="privacy" class="content-section active">
+            <div class="disclaimer">
+                <h3>⚠️ Important Disclaimer</h3>
+                <p><strong>OfferCaptain is NOT affiliated with, endorsed by, or sponsored by Capital One Financial Corporation or any of its subsidiaries.</strong> We are an independent third-party developer providing browser extension services.</p>
+            </div>
+
+            <div class="section">
+                <h2>Information We Collect</h2>
+                <p>OfferCaptain operates entirely within your browser and does not collect, store, or transmit personal information. We may use analytics services (such as Google Analytics) to understand how users interact with our extension. Any analytics data collected is used solely to improve the extension's functionality and user experience.</p>
+            </div>
+
+            <div class="section">
+                <h2>How We Use Information</h2>
+                <ul>
+                    <li>To provide and maintain the extension service</li>
+                    <li>To improve extension functionality and user experience</li>
+                    <li>To respond to user support requests</li>
+                    <li>To comply with legal obligations</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Data Storage</h2>
+                <ul>
+                    <li>All search and filtering operations happen locally in your browser</li>
+                    <li>No user data is stored on our servers</li>
+                    <li>Extension preferences are stored locally in your browser</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Third-Party Services</h2>
+                <p>Our extension interacts with Capital One's website to provide search and filtering capabilities. We are <strong>completely independent</strong> from Capital One and have no business relationship with them. We do not have access to Capital One's systems, user data, or internal information. Any data you provide to Capital One is subject to their privacy policy, not ours. Capital One has no control over or responsibility for our extension.</p>
+            </div>
+
+            <div class="section">
+                <h2>Analytics and Tracking</h2>
+                <p>We may use Google Analytics to understand how users interact with our extension. This helps us improve the user experience and identify areas for enhancement. Analytics data is collected anonymously and does not include personal information.</p>
+            </div>
+
+            <div class="section">
+                <h2>Data Security</h2>
+                <p>We implement appropriate security measures to protect any information we may collect. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+            </div>
+
+            <div class="section">
+                <h2>Changes to This Policy</h2>
+                <p>We may update this privacy policy from time to time. We will notify users of any material changes by posting the new policy on this page and updating the "Last Updated" date.</p>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>If you have any questions about this privacy policy or our data practices, please contact us:</p>
+                <ul>
+                    <li><strong>Privacy-related questions:</strong> simplesolutions.webdev1@gmail.com</li>
+                    <li><strong>Technical support:</strong> simplesolutions.webdev1@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Terms of Service Section -->
+        <div id="terms" class="content-section">
+            <div class="disclaimer">
+                <h3>⚠️ Important Disclaimer</h3>
+                <p><strong>OfferCaptain is NOT affiliated with, endorsed by, or sponsored by Capital One Financial Corporation or any of its subsidiaries.</strong> We are an independent third-party developer providing browser extension services. Capital One has no involvement in the development, operation, or maintenance of this extension.</p>
+            </div>
+
+            <div class="section">
+                <h2>Acceptance of Terms</h2>
+                <p>By installing and using the OfferCaptain extension, you agree to these Terms of Service. If you do not agree to these terms, please do not use the extension.</p>
+            </div>
+
+            <div class="section">
+                <h2>Service Description</h2>
+                <p>OfferCaptain is a browser extension that provides search and filtering capabilities for credit card reward offers displayed on Capital One's website. The extension operates entirely within your browser and does not modify or interfere with Capital One's website functionality.</p>
+            </div>
+
+            <div class="section">
+                <h2>No Affiliation with Capital One</h2>
+                <ul>
+                    <li>We are <strong>completely independent</strong> from Capital One Financial Corporation</li>
+                    <li>We have <strong>no business relationship</strong> with Capital One</li>
+                    <li>We do not <strong>represent or speak for</strong> Capital One</li>
+                    <li>Capital One has <strong>no control</strong> over our extension or its functionality</li>
+                    <li>We are <strong>not authorized</strong> by Capital One to provide any services</li>
+                    <li>Any issues with Capital One's website or services should be directed to Capital One, not us</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>User Responsibilities</h2>
+                <ul>
+                    <li>You must comply with Capital One's terms of service when using their website</li>
+                    <li>You are responsible for verifying the accuracy of any offer information</li>
+                    <li>You must not use the extension for any illegal or unauthorized purpose</li>
+                    <li>You must not attempt to reverse engineer or copy the extension</li>
+                    <li>You understand that we are not Capital One and cannot resolve Capital One-related issues</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Service Availability</h2>
+                <ul>
+                    <li>Extension functionality depends on the structure and availability of Capital One's website</li>
+                    <li>We do not guarantee uninterrupted service</li>
+                    <li>We may update the extension to maintain compatibility with website changes</li>
+                    <li>Changes to Capital One's website may affect extension functionality</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Intellectual Property</h2>
+                <ul>
+                    <li>The extension and its code are protected by copyright and other intellectual property laws</li>
+                    <li>You may not copy, modify, or distribute the extension without permission</li>
+                    <li>The extension is provided for personal, non-commercial use only</li>
+                    <li>Capital One's trademarks, logos, and branding remain their property</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Limitation of Liability</h2>
+                <ul>
+                    <li>The extension is provided "as is" without warranties of any kind</li>
+                    <li>We are not responsible for any decisions made based on information found using the extension</li>
+                    <li>We are not liable for any damages arising from the use of the extension</li>
+                    <li>We are not responsible for any issues with Capital One's website or services</li>
+                    <li>We are not liable for any financial decisions or consequences related to credit card offers</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Privacy and Data</h2>
+                <p>Your privacy is important to us. Please review our Privacy Policy to understand how we collect, use, and protect your information. By using the extension, you consent to the collection and use of information as described in our Privacy Policy.</p>
+            </div>
+
+            <div class="section">
+                <h2>Changes to Terms</h2>
+                <p>We may update these terms at any time. We will notify users of any material changes by posting the new terms on this page and updating the "Last Updated" date. Continued use of the extension constitutes acceptance of updated terms.</p>
+            </div>
+
+            <div class="section">
+                <h2>Termination</h2>
+                <p>We may terminate or suspend access to the extension immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms of Service.</p>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>If you have any questions about these terms of service, please contact us:</p>
+                <ul>
+                    <li><strong>Questions about these terms:</strong> simplesolutions.webdev1@gmail.com</li>
+                    <li><strong>Technical support:</strong> simplesolutions.webdev1@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Last Updated:</strong> August 14, 2025</p>
+            <p>&copy; 2024 OfferCaptain. All rights reserved.</p>
+        </div>
+    </div>
+
+    <button class="back-to-top" onclick="scrollToTop()" title="Back to Top">↑</button>
+
+    <script>
+        function showSection(sectionName) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected section
+            document.getElementById(sectionName).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+            
+            // Scroll to top of the section
+            document.getElementById(sectionName).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Show/hide back to top button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html> 
